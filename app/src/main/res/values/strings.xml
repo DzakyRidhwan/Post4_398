@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">A399-Posttest4</string>
+
+    <string-array name="status_pernikahan_array">
+        <item>Belum Menikah</item>
+        <item>Menikah</item>
+        <item>Janda</item>
+        <item>Janda Anak 1</item>
+        <item>Duda</item>
+    </string-array>
+</resources>
